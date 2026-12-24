@@ -1,0 +1,5 @@
+﻿city,night_stores,night_orders,avg_gmv,avg_var_cm,actual_orders_per_store_night,breakeven_orders_per_store_night,gap_orders_per_store_night,total_night_cm_inr
+Gurugram,4,5239,471.39,47.68,23.39,48.23,-24.85,-265379.95
+Hyderabad,4,5061,478.21,49.65,22.59,46.32,-23.73,-263896.17
+Mumbai,4,8973,472.94,48.01,40.06,47.91,-7.85,-84421.58
+Bengaluru,4,10070,477.32,49.39,44.96,46.57,-1.61,-17815.72

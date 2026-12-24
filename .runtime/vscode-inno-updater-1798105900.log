@@ -1,0 +1,18 @@
+Dec 24 15:21:40.608 INFO Removing files from base directory of "C:\\Users\\Admin\\AppData\\Local\\Programs\\Microsoft VS Code\\Code.exe", preserving commit folder: 5333c1dd67, main_exe: Some("Code.exe"), proxy_exe: None
+Dec 24 15:21:40.629 INFO remove_files: "C:\\Users\\Admin\\AppData\\Local\\Programs\\Microsoft VS Code\\Code.exe", commit: 5333c1dd67, main_exe: Some("Code.exe"), proxy_exe: None
+Dec 24 15:21:40.629 INFO Reading top-level directory: "C:\\Users\\Admin\\AppData\\Local\\Programs\\Microsoft VS Code"
+Dec 24 15:21:40.629 INFO Skipping commit folder: "C:\\Users\\Admin\\AppData\\Local\\Programs\\Microsoft VS Code\\5333c1dd67"
+Dec 24 15:21:40.629 INFO Processing bin directory: "C:\\Users\\Admin\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+Dec 24 15:21:40.630 INFO Skipping non-old file in bin: "C:\\Users\\Admin\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\code"
+Dec 24 15:21:40.630 INFO Skipping non-old file in bin: "C:\\Users\\Admin\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\code-tunnel.exe"
+Dec 24 15:21:40.630 INFO Skipping non-old file in bin: "C:\\Users\\Admin\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\code.cmd"
+Dec 24 15:21:40.630 INFO Skipping code_path executable: "C:\\Users\\Admin\\AppData\\Local\\Programs\\Microsoft VS Code\\Code.exe"
+Dec 24 15:21:40.630 INFO Skipping VisualElementsManifest.xml: "C:\\Users\\Admin\\AppData\\Local\\Programs\\Microsoft VS Code\\Code.VisualElementsManifest.xml"
+Dec 24 15:21:40.630 INFO Skipping unins file: "C:\\Users\\Admin\\AppData\\Local\\Programs\\Microsoft VS Code\\unins000.dat"
+Dec 24 15:21:40.630 INFO Skipping unins file: "C:\\Users\\Admin\\AppData\\Local\\Programs\\Microsoft VS Code\\unins000.exe"
+Dec 24 15:21:40.631 INFO Skipping unins file: "C:\\Users\\Admin\\AppData\\Local\\Programs\\Microsoft VS Code\\unins000.msg"
+Dec 24 15:21:40.631 INFO Collected all directories and file handles for removal
+Dec 24 15:21:40.631 INFO All file handles marked for deletion
+Dec 24 15:21:40.631 INFO All files deleted
+Dec 24 15:21:40.631 INFO File removal operation completed
+Dec 24 15:21:40.631 INFO Successfully completed file removal operation

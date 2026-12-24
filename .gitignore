@@ -1,0 +1,30 @@
+# --- Secrets & Environment ---
+.env
+.env.*
+!.env.example
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.venv/
+venv/
+env/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# --- Data (uncomment if you don't want to push large CSVs to GitHub) ---
+# data/raw/*.csv
+# data/processed/*.csv
+
+# --- Power BI Temp / Backup Files ---
+*.pbix.bak
+~$*.pbix
+
+# --- OS & Editor ---
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

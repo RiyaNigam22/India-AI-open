@@ -1,0 +1,6 @@
+﻿Metric,Control,Free Delivery,Diff / Lift
+Assigned Users,"20,902","21,098",SRM p = 0.3389
+Night Orders / User,0.6501,0.7467,"+0.0966 (+14.85%, p = 1.66e-10)"
+Conversion Rate (>=1 order),21.18%,21.53%,+0.35 pp (p = 0.3773)
+Night GMV / User,₹308.51,₹355.09,₹+46.57
+Night Variable CM / User,₹40.30,₹27.82,₹-12.48 (p = 5.50e-48)

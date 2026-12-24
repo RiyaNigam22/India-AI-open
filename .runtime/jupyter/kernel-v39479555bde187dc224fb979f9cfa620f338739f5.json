@@ -1,0 +1,1 @@
+{"key":"820c2083-b641-44b5-bd63-6b42b0cbdb20","signature_scheme":"hmac-sha256","transport":"tcp","ip":"127.0.0.1","hb_port":9000,"control_port":9001,"shell_port":9002,"stdin_port":9003,"iopub_port":9004,"kernel_name":"python3135jvsc74a57bd0b53ec6bdb57673b47aeff2c706de5fac9e362d357caf6fa989dffd2139df819a"}

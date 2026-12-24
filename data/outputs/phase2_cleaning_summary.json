@@ -1,0 +1,15 @@
+{
+  "raw_orders": 340249,
+  "raw_utc_rows": 102224,
+  "duplicates_removed": 3702,
+  "test_orders_removed_post_dedup": 900,
+  "clean_delivered_orders": 316981,
+  "clean_refunded_rows": 10005,
+  "clean_cancelled_orders": 8661,
+  "refunded_delivered_matched": 10005,
+  "gross_gmv_inr": 179631206.2,
+  "refunded_gmv_inr": 3374553.45,
+  "net_gmv_inr": 176256652.75,
+  "since_launch_delivered_orders": 173726,
+  "since_launch_night_orders": 29343
+}

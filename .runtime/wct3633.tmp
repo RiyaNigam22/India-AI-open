@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <update throttle="100" rescan="1440" currentversion="26.218.1108.0006" maxapplicable="26.999.9999.9999" minapplicable="16.000.0000.0000" maxrandomdelay="360" absolutedelay="4320" useractivedelay="7" maxidlechecks="6">
+    <binary sha1hash="sqOXniCLZ8ko+MQLOnxpRQ3EsqY=" sha256hash="u/l696y8TCh2SyvktIl2prZQ49WCdbXIcZ5guNYzFfM=" url="https://oneclient.sfx.ms/Win/Installers/26.218.1108.0006/OneDriveSetup.exe" />
+    <amd64binary sha1hash="uO4jW/eOK+jpRo/QkIJOAwOUcfQ=" sha256hash="7tpIJkpIcHQlkscSSbIaIzEKiAn7ZgFFmFAmxP7Rwag=" url="https://oneclient.sfx.ms/Win/Installers/26.218.1108.0006/amd64/OneDriveSetup.exe" />
+    <arm64binary sha1hash="7QWHYc3IQOw4XuZT+vzjLwAbwr0=" sha256hash="9VU6srrfH8r9sVDdeLtpBJhMyb2niFTTOGSzjIDleiM=" url="https://oneclient.sfx.ms/Win/Installers/26.218.1108.0006/arm64/OneDriveSetup.exe" />
+    <codeci386 version="9.0.1.58426469" url="https://oneclient.sfx.ms/Win/Prod/Codecs/9.0.1.58426469/26.218.1108.0006/i386/codecodsupayload.cab" sha256hash="2nu/xCUD+LlMiDIBPHIGgVy+C/06MkyVmld7zou/ZMY=" />
+    <codecamd64 version="9.0.1.58426469" url="https://oneclient.sfx.ms/Win/Prod/Codecs/9.0.1.58426469/26.218.1108.0006/amd64/codecodsupayload.cab" sha256hash="bVtS0x6dzt8olA6ebHKVX1cVCXhjKaZDSJ8plPNip+c=" />
+    <codecarm64 version="9.0.1.58426469" url="https://oneclient.sfx.ms/Win/Prod/Codecs/9.0.1.58426469/26.218.1108.0006/arm64/codecodsupayload.cab" sha256hash="HpumYD0TclYCuK6NWKSGLvgOOd9yB4Le1Pj1gWRQpko=" />
+  </update>
+</root>

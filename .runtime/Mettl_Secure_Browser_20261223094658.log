@@ -1,0 +1,81 @@
+[4BC8:2B8C][2026-12-23T09:46:58]i001: Burn v3.14.1.8722, Windows v10.0 (Build 26300: Service Pack 0), path: C:\ProgramData\Package Cache\{c581f8b5-084f-483d-a2a4-f81f3a6eb5a6}\MettlSecureBrowserInstaller.exe
+[4BC8:2B8C][2026-12-23T09:46:58]i000: Initializing numeric variable 'DotNetMinimumVersion' to value '528040'
+[4BC8:2B8C][2026-12-23T09:46:58]i000: Initializing version variable 'VisualCppMinimumVersion' to value '14.26.28720.0'
+[4BC8:2B8C][2026-12-23T09:46:58]i009: Command Line: '"-burn.clean.room=C:\ProgramData\Package Cache\{c581f8b5-084f-483d-a2a4-f81f3a6eb5a6}\MettlSecureBrowserInstaller.exe" -burn.filehandle.attached=644 -burn.filehandle.self=660 /uninstall'
+[4BC8:2B8C][2026-12-23T09:46:58]i000: Setting string variable 'WixBundleLog' to value 'E:\zippto-night-owl-analytics\.runtime\Mettl_Secure_Browser_20261223094658.log'
+[4BC8:2B8C][2026-12-23T09:46:59]i000: Setting string variable 'WixBundleManufacturer' to value 'Mettl'
+[4BC8:53D0][2026-12-23T09:46:59]i000: Setting numeric variable 'WixStdBALanguageId' to value 1033
+[4BC8:53D0][2026-12-23T09:46:59]i000: Setting version variable 'WixBundleFileVersion' to value '47.0.1.0'
+[4BC8:2B8C][2026-12-23T09:46:59]i100: Detect begin, 5 packages
+[4BC8:2B8C][2026-12-23T09:46:59]i000: Setting string variable 'NETFRAMEWORK45' to value '534296'
+[4BC8:2B8C][2026-12-23T09:46:59]i052: Condition 'VersionNT64' evaluates to true.
+[4BC8:2B8C][2026-12-23T09:46:59]i000: Setting version variable 'VisualCppInstalledVersionX64' to value '14.44.35211.0'
+[4BC8:2B8C][2026-12-23T09:46:59]i052: Condition 'NOT VersionNT64' evaluates to false.
+[4BC8:2B8C][2026-12-23T09:46:59]i052: Condition 'NETFRAMEWORK45 >= DotNetMinimumVersion' evaluates to true.
+[4BC8:2B8C][2026-12-23T09:46:59]i052: Condition 'VisualCppInstalledVersionX64 >= VisualCppMinimumVersion' evaluates to true.
+[4BC8:2B8C][2026-12-23T09:46:59]i052: Condition 'VisualCppInstalledVersionX86 >= VisualCppMinimumVersion' evaluates to false.
+[4BC8:2B8C][2026-12-23T09:46:59]i103: Detected related package: {33D9E7FE-A488-4D03-8F0E-7380DAE70597}, scope: PerMachine, version: 47.0.1.0, language: 0 operation: MajorUpgrade
+[4BC8:2B8C][2026-12-23T09:46:59]i101: Detected package: NetFx48Web, state: Present, cached: None
+[4BC8:2B8C][2026-12-23T09:46:59]i101: Detected package: vc_redist.x64.exe, state: Present, cached: None
+[4BC8:2B8C][2026-12-23T09:46:59]i101: Detected package: vc_redist.x86.exe, state: Absent, cached: None
+[4BC8:2B8C][2026-12-23T09:46:59]i101: Detected package: SetupX64, state: Present, cached: Complete
+[4BC8:2B8C][2026-12-23T09:46:59]i101: Detected package: SetupX86, state: Absent, cached: None
+[4BC8:2B8C][2026-12-23T09:46:59]i199: Detect complete, result: 0x0
+[4BC8:2B8C][2026-12-23T09:47:01]i200: Plan begin, 5 packages, action: Uninstall
+[4BC8:2B8C][2026-12-23T09:47:01]i000: Setting string variable 'WixBundleRollbackLog_SetupX64' to value 'E:\zippto-night-owl-analytics\.runtime\Mettl_Secure_Browser_20261223094658_000_SetupX64_rollback.log'
+[4BC8:2B8C][2026-12-23T09:47:01]i000: Setting string variable 'WixBundleLog_SetupX64' to value 'E:\zippto-night-owl-analytics\.runtime\Mettl_Secure_Browser_20261223094658_000_SetupX64.log'
+[4BC8:2B8C][2026-12-23T09:47:01]w321: Skipping dependency registration on package with no dependency providers: vc_redist.x86.exe
+[4BC8:2B8C][2026-12-23T09:47:01]w321: Skipping dependency registration on package with no dependency providers: vc_redist.x64.exe
+[4BC8:2B8C][2026-12-23T09:47:01]w321: Skipping dependency registration on package with no dependency providers: NetFx48Web
+[4BC8:2B8C][2026-12-23T09:47:01]i201: Planned package: SetupX86, state: Absent, default requested: Absent, ba requested: Absent, execute: None, rollback: None, cache: No, uncache: No, dependency: Unregister
+[4BC8:2B8C][2026-12-23T09:47:01]i201: Planned package: SetupX64, state: Present, default requested: Absent, ba requested: Absent, execute: Uninstall, rollback: Install, cache: No, uncache: Yes, dependency: Unregister
+[4BC8:2B8C][2026-12-23T09:47:01]i201: Planned package: vc_redist.x86.exe, state: Absent, default requested: None, ba requested: None, execute: None, rollback: None, cache: No, uncache: No, dependency: None
+[4BC8:2B8C][2026-12-23T09:47:01]i201: Planned package: vc_redist.x64.exe, state: Present, default requested: None, ba requested: None, execute: None, rollback: None, cache: No, uncache: No, dependency: None
+[4BC8:2B8C][2026-12-23T09:47:01]i201: Planned package: NetFx48Web, state: Present, default requested: None, ba requested: None, execute: None, rollback: None, cache: No, uncache: No, dependency: None
+[4BC8:2B8C][2026-12-23T09:47:01]i299: Plan complete, result: 0x0
+[4BC8:2B8C][2026-12-23T09:47:01]i300: Apply begin
+[4BC8:2B8C][2026-12-23T09:47:02]i010: Launching elevated engine process.
+[4BC8:2B8C][2026-12-23T09:47:02]i011: Launched elevated engine process.
+[4BC8:2B8C][2026-12-23T09:47:02]i012: Connected to elevated engine.
+[2C2C:5C88][2026-12-23T09:47:02]i358: Pausing automatic updates.
+[2C2C:5C88][2026-12-23T09:47:02]i359: Paused automatic updates.
+[2C2C:5C88][2026-12-23T09:47:02]i360: Creating a system restore point.
+[2C2C:5C88][2026-12-23T09:47:02]w363: Could not create system restore point, error: 0x80070422. Continuing...
+[2C2C:5C88][2026-12-23T09:47:02]i371: Updating session, registration key: SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\{c581f8b5-084f-483d-a2a4-f81f3a6eb5a6}, resume: Active, restart initiated: No, disable resume: No
+[2C2C:5C88][2026-12-23T09:47:02]i329: Removed package dependency provider: {4E43E9EB-9FDE-4FFA-B0B7-6091D0F82927}, package: SetupX86
+[2C2C:5C88][2026-12-23T09:47:02]i326: Removed dependency: {c581f8b5-084f-483d-a2a4-f81f3a6eb5a6} on package provider: {33D9E7FE-A488-4D03-8F0E-7380DAE70597}, package SetupX64
+[2C2C:5C88][2026-12-23T09:47:02]i329: Removed package dependency provider: {33D9E7FE-A488-4D03-8F0E-7380DAE70597}, package: SetupX64
+[2C2C:5C88][2026-12-23T09:47:02]i301: Applying execute package: SetupX64, action: Uninstall, path: (null), arguments: ' ARPSYSTEMCOMPONENT="1" MSIFASTINSTALL="7"'
+[4BC8:2B8C][2026-12-23T09:47:09]i319: Applied execute package: SetupX64, result: 0x0, restart: None
+[2C2C:5C88][2026-12-23T09:47:09]i351: Removing cached package: SetupX64, from path: C:\ProgramData\Package Cache\{33D9E7FE-A488-4D03-8F0E-7380DAE70597}v47.0.1.0\
+[2C2C:5C88][2026-12-23T09:47:09]i372: Session end, registration key: SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\{c581f8b5-084f-483d-a2a4-f81f3a6eb5a6}, resume: None, restart: None, disable resume: No
+[2C2C:5C88][2026-12-23T09:47:09]i330: Removed bundle dependency provider: {c581f8b5-084f-483d-a2a4-f81f3a6eb5a6}
+[2C2C:5C88][2026-12-23T09:47:09]i352: Removing cached bundle: {c581f8b5-084f-483d-a2a4-f81f3a6eb5a6}, from path: C:\ProgramData\Package Cache\{c581f8b5-084f-483d-a2a4-f81f3a6eb5a6}\
+[2C2C:5C88][2026-12-23T09:47:13]w354: Unable to remove cached bundle: {c581f8b5-084f-483d-a2a4-f81f3a6eb5a6}, from path: C:\ProgramData\Package Cache\{c581f8b5-084f-483d-a2a4-f81f3a6eb5a6}\, reason: 0x80070091. Continuing...
+[2C2C:5C88][2026-12-23T09:47:13]i371: Updating session, registration key: SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\{c581f8b5-084f-483d-a2a4-f81f3a6eb5a6}, resume: None, restart initiated: No, disable resume: No
+[4BC8:2B8C][2026-12-23T09:47:14]i399: Apply complete, result: 0x0, restart: None, ba requested restart:  No
+[4BC8:2B8C][2026-12-23T09:47:31]i500: Shutting down, exit code: 0x0
+[4BC8:2B8C][2026-12-23T09:47:31]i410: Variable: DotNetMinimumVersion = 528040
+[4BC8:2B8C][2026-12-23T09:47:31]i410: Variable: NETFRAMEWORK45 = 534296
+[4BC8:2B8C][2026-12-23T09:47:31]i410: Variable: VersionNT64 = 10.0.0.0
+[4BC8:2B8C][2026-12-23T09:47:31]i410: Variable: VisualCppInstalledVersionX64 = 14.44.35211.0
+[4BC8:2B8C][2026-12-23T09:47:31]i410: Variable: VisualCppMinimumVersion = 14.26.28720.0
+[4BC8:2B8C][2026-12-23T09:47:31]i410: Variable: WixBundleAction = 3
+[4BC8:2B8C][2026-12-23T09:47:31]i410: Variable: WixBundleElevated = 1
+[4BC8:2B8C][2026-12-23T09:47:31]i410: Variable: WixBundleFileVersion = 47.0.1.0
+[4BC8:2B8C][2026-12-23T09:47:31]i410: Variable: WixBundleInstalled = 1
+[4BC8:2B8C][2026-12-23T09:47:31]i410: Variable: WixBundleLog = E:\zippto-night-owl-analytics\.runtime\Mettl_Secure_Browser_20261223094658.log
+[4BC8:2B8C][2026-12-23T09:47:31]i410: Variable: WixBundleLog_SetupX64 = E:\zippto-night-owl-analytics\.runtime\Mettl_Secure_Browser_20261223094658_000_SetupX64.log
+[4BC8:2B8C][2026-12-23T09:47:31]i410: Variable: WixBundleManufacturer = Mettl
+[4BC8:2B8C][2026-12-23T09:47:31]i410: Variable: WixBundleName = Mettl Secure Browser
+[4BC8:2B8C][2026-12-23T09:47:31]i410: Variable: WixBundleOriginalSource = E:\MSB.exe
+[4BC8:2B8C][2026-12-23T09:47:31]i410: Variable: WixBundleOriginalSourceFolder = E:\
+[4BC8:2B8C][2026-12-23T09:47:31]i410: Variable: WixBundleProviderKey = {c581f8b5-084f-483d-a2a4-f81f3a6eb5a6}
+[4BC8:2B8C][2026-12-23T09:47:31]i410: Variable: WixBundleRollbackLog_SetupX64 = E:\zippto-night-owl-analytics\.runtime\Mettl_Secure_Browser_20261223094658_000_SetupX64_rollback.log
+[4BC8:2B8C][2026-12-23T09:47:31]i410: Variable: WixBundleSourceProcessFolder = C:\ProgramData\Package Cache\{c581f8b5-084f-483d-a2a4-f81f3a6eb5a6}\
+[4BC8:2B8C][2026-12-23T09:47:31]i410: Variable: WixBundleSourceProcessPath = C:\ProgramData\Package Cache\{c581f8b5-084f-483d-a2a4-f81f3a6eb5a6}\MettlSecureBrowserInstaller.exe
+[4BC8:2B8C][2026-12-23T09:47:31]i410: Variable: WixBundleTag = 
+[4BC8:2B8C][2026-12-23T09:47:31]i410: Variable: WixBundleUILevel = 4
+[4BC8:2B8C][2026-12-23T09:47:31]i410: Variable: WixBundleVersion = 47.0.1.0
+[4BC8:2B8C][2026-12-23T09:47:31]i410: Variable: WixStdBALanguageId = 1033
+[4BC8:2B8C][2026-12-23T09:47:31]i007: Exit code: 0x0, restarting: No

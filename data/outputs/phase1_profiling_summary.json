@@ -1,0 +1,11 @@
+{
+  "raw_orders_rows": 340249,
+  "exact_full_row_duplicates": 1133,
+  "duplicate_order_id_status_rows": 3702,
+  "raw_utc_rows_ends_with_Z": 102224,
+  "test_order_rows": 917,
+  "orphan_customer_ids": 917,
+  "unique_raw_cities": 13,
+  "null_promo_code": 280899,
+  "null_delivered_minutes": 18921
+}
