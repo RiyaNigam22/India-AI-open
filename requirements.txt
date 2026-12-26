@@ -119,3 +119,6 @@ webcolors==25.10.0
 websocket-client==1.9.2
 wheel==0.48.0
 wrapt==2.6.0.dev1
+streamlit
+pandas
+plotly
